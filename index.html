@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎮 Tic Tac Toe</h1>
+
+  <!-- Mode Selection -->
+  <div class="mode-select">
+    <label for="mode">Choose Mode:</label>
+    <select id="mode">
+      <option value="pvp">Player vs Player</option>
+      <option value="pvc">Player vs Computer</option>
+    </select>
+  </div>
+
+  <!-- Player Names -->
+  <div class="player-inputs">
+    <label for="player1">Player 1:</label>
+    <input type="text" id="player1" placeholder="Enter name" value="Player 1">
+
+    <label for="player2">Player 2:</label>
+    <input type="text" id="player2" placeholder="Enter name" value="Player 2">
+  </div>
+
+  <!-- Game Board -->
+  <div id="board" class="board"></div>
+
+  <!-- Status -->
+  <p id="status">Turn: Player 1</p>
+
+  <!-- Reset Button -->
+  <button id="reset">🔄 Reset Game</button>
+
+  <!-- Winner List -->
+  <div class="winlist-container">
+    <h3>🏆 Winner List</h3>
+    <ul id="winList"></ul>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
